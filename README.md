@@ -17,7 +17,7 @@
 - ⚡ Fun fact and passions: ☕ Coffee & 🚴 Cycling make my day!
 
 ## 🚀 Projects
-- **Next.js • React • TypeScript • Tailwind CSS:** [Source Code](https://github.com/Anne-Zwift/curio-and-cart), [Live Site](https://curio-and-cart.vercel.app/)
+- **Next.js • React • TypeScript • Tailwind CSS:** [Source Code](https://github.com/Anne-Zwift/curio-and-cart), [Live Site Vercel](https://curio-and-cart.vercel.app/)
 - **Backend REST API with Express:** [REST API Express](https://github.com/Anne-Zwift/Express.js-API), [Project Plan](https://github.com/users/Anne-Zwift/projects/10)
 - **Semester Project:** [Semester Project - APP](https://github.com/Anne-Zwift/semester-project-2) and [Netlify](https://golden-conkies-93f7fb.netlify.app/), [Project Plan](https://github.com/users/Anne-Zwift/projects/9)
 - **Portfolio Website:** [anne-zwift.github.io/FED1-POR1-Anne-Zwift](https://anne-zwift.github.io/FED1-POR1-Anne-Zwift/)
